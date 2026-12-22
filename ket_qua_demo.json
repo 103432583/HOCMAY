@@ -1,0 +1,30 @@
+{
+  "dataset": "Ảnh mô phỏng",
+  "gallery": 32,
+  "models": {
+    "osnet": {
+      "queries": 16,
+      "rank1": 1.0,
+      "rank5": 1.0,
+      "mAP": 0.9583333333333333,
+      "encode_seconds": 2.0333,
+      "score_seconds": 0.0001
+    },
+    "resnet": {
+      "queries": 16,
+      "rank1": 1.0,
+      "rank5": 1.0,
+      "mAP": 0.9739583333333333,
+      "encode_seconds": 2.1692,
+      "score_seconds": 0.0078
+    },
+    "svm": {
+      "queries": 16,
+      "rank1": 0.9375,
+      "rank5": 0.9375,
+      "mAP": 0.9192708333333333,
+      "encode_seconds": 0.0226,
+      "score_seconds": 0.0063
+    }
+  }
+}
